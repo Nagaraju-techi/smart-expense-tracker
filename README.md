@@ -113,6 +113,6 @@ Users can understand where money is being spent, identify costly categories, and
 
 ## 👨‍💻 Author
 
-Nagaraju
+Gande Nagaraju
 
 ---
